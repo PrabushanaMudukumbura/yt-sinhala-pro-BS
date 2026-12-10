@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141928" />
+      <stop offset="100%" stop-color="#090b10" />
+    </linearGradient>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff335c" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#34d399" />
+    </linearGradient>
+  </defs>
+
+  <!-- Rounded App Tile -->
+  <rect x="16" y="16" width="480" height="480" rx="112" fill="url(#bgGrad)" stroke="#262e45" stroke-width="8" />
+
+  <!-- Stylized Play Badge -->
+  <rect x="82" y="128" width="236" height="176" rx="44" fill="url(#brandGrad)" />
+  <polygon points="175,176 175,256 245,216" fill="#ffffff" />
+
+  <!-- Live Audio Interpreter Waveform Bars -->
+  <rect x="344" y="176" width="18" height="80" rx="9" fill="url(#waveGrad)" />
+  <rect x="376" y="146" width="18" height="140" rx="9" fill="url(#waveGrad)" />
+  <rect x="408" y="166" width="18" height="100" rx="9" fill="url(#waveGrad)" />
+
+  <!-- Sri Lankan Sinhala Badge Pill -->
+  <rect x="82" y="336" width="348" height="68" rx="34" fill="#181f33" stroke="#ff335c" stroke-opacity="0.45" stroke-width="4" />
+  <text
+    x="256"
+    y="381"
+    text-anchor="middle"
+    fill="#f8fafc"
+    font-family="'Noto Sans Sinhala', 'Nirmala UI', 'Iskoola Pota', sans-serif"
+    font-size="36"
+    font-weight="700"
+  >සිංහල PRO</text>
+</svg>

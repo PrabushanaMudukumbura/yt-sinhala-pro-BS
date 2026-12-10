@@ -1,0 +1,5 @@
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+websockets>=14.0
+google-genai>=1.10.0
+yt-dlp[default]>=2025.1.15
